@@ -657,13 +657,13 @@ const FractionalCAIO = () => {
         </div>
       </section>
 
-      {/* Based in Kent */}
-      <section className="py-20 relative" id="based-in-kent">
+      {/* Working across London and the South East */}
+      <section className="py-20 relative" id="london-and-south-east">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="text-4xl md:text-5xl font-heading mb-4">
-              <span className="text-foreground">BASED IN KENT, </span>
-              <span className="text-gradient-animate glow-green">WORKING ACROSS LONDON AND THE SOUTH EAST</span>
+              <span className="text-foreground">Working across </span>
+              <span className="text-gradient-animate glow-green">London and the South East</span>
             </h2>
           </div>
 
@@ -671,7 +671,7 @@ const FractionalCAIO = () => {
             <Card className="card-enhanced">
               <CardContent className="p-8">
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  The AI Expert is based in Kent and works with mid-sized businesses across Kent, London and the South East, in person where it helps. Look for three things in any fractional CAIO: they build as well as advise, they have done it in your sector, and they will tell you when you don't need one.
+                  The AI Expert works with mid-sized businesses across London and the South East, including Kent, Surrey and Sussex, in person where it helps. Look for three things in any fractional CAIO: they build as well as advise, they have done it in your sector, and they will tell you when you don't need one.
                 </p>
               </CardContent>
             </Card>

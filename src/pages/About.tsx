@@ -97,12 +97,12 @@ const aboutFaqs = [
   {
     question: "What does The AI Expert specialise in?",
     answer:
-      "The AI Expert specialises in fractional Chief AI Officer (CAIO) services for small and mid-sized businesses, and in building the AI systems those businesses need. The work runs in three steps: AI literacy, so leaders and staff know what good output looks like; AI strategy and governance, including vendor evaluation; and hands-on implementation with the client's team. The practice is based in Kent and works with clients in London and across the UK.",
+      "The AI Expert specialises in fractional Chief AI Officer (CAIO) services for small and mid-sized businesses, and in building the AI systems those businesses need. The work runs in three steps: AI literacy, so leaders and staff know what good output looks like; AI strategy and governance, including vendor evaluation; and hands-on implementation with the client's team. The practice works with clients in London, the South East and across the UK.",
   },
   {
     question: "Where is The AI Expert based?",
     answer:
-      "In Kent, UK. Most clients are in London, and the practice also works remotely across the UK and Europe.",
+      "London and the South East of England. Most clients are in London, and the practice also works remotely across the UK and Europe.",
   },
   {
     question: "Is The AI Expert the same as ai-expert.co.uk?",
@@ -141,9 +141,8 @@ const About = () => {
             <div className="space-y-6">
               <Reveal delay={80}>
                 <p className="lede">
-                  The AI Expert is a boutique AI advisory practice based in
-                  Kent, UK, founded by Erik Schwartz. Erik works as a
-                  fractional Chief AI Officer for small and mid-sized
+                  The AI Expert is a boutique AI advisory practice in London and the South East of England, founded by Erik Schwartz.
+                  Erik works as a fractional Chief AI Officer for small and mid-sized
                   businesses, mostly in London, and builds the AI systems with
                   them, not just the plan. Every engagement follows the same
                   path from AI-curious to AI-powered: literacy first, so the

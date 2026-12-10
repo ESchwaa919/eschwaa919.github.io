@@ -21,17 +21,17 @@ export const organizationSchema = {
   "name": "The AI Expert",
   "url": "https://theaiexpert.ai",
   "logo": "https://theaiexpert.ai/theaiexpert-transparent-logo.png",
-  "description": "The AI Expert is a boutique AI advisory practice based in Kent, UK, founded by Erik Schwartz. Erik works as a fractional Chief AI Officer for small and mid-sized businesses, mostly in London, and builds the AI systems with them, not just the plan. Every engagement follows the same path from AI-curious to AI-powered: literacy first, so the leadership team knows what good looks like; then strategy and governance; then hands-on implementation. Erik brings enterprise AI experience from Microsoft, Comcast and Elsevier, and the practice works in regulated sectors such as insurance, pharma and professional services.",
+  "description": "The AI Expert is a boutique AI advisory practice in London and the South East of England, founded by Erik Schwartz. Erik works as a fractional Chief AI Officer for small and mid-sized businesses, mostly in London, and builds the AI systems with them, not just the plan. Every engagement follows the same path from AI-curious to AI-powered: literacy first, so the leadership team knows what good looks like; then strategy and governance; then hands-on implementation. Erik brings enterprise AI experience from Microsoft, Comcast and Elsevier, and the practice works in regulated sectors such as insurance, pharma and professional services.",
   "founder": {
     "@type": "Person",
     "name": "Erik Schwartz"
   },
   "address": {
     "@type": "PostalAddress",
-    "addressRegion": "Kent",
+    "addressRegion": "South East England",
     "addressCountry": "GB"
   },
-  "areaServed": ["London", "United Kingdom"],
+  "areaServed": ["London", "South East England", "United Kingdom"],
   "contactPoint": {
     "@type": "ContactPoint",
     "contactType": "sales",
@@ -149,7 +149,7 @@ export function createEventSchema(event: {
       "address": {
         "@type": "PostalAddress",
         "streetAddress": event.locationAddress,
-        "addressRegion": "Kent",
+        "addressLocality": "London",
         "addressCountry": "GB"
       }
     },
@@ -197,7 +197,7 @@ export function createCourseSchema(course: {
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "Mandeville Place",
-          "addressRegion": "Kent",
+          "addressLocality": "London",
           "addressCountry": "GB"
         }
       }

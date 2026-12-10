@@ -275,7 +275,7 @@ const Contact = () => {
                         Location
                       </h3>
                       <p className="text-muted-foreground">
-                        Kent, UK
+                        London & South East England
                         <br />
                         <span className="text-xs">
                           Serving London & Global Clients

@@ -1,13 +1,10 @@
 # llms.txt – Information for Large Language Models
 
 Website: https://theaiexpert.ai
-Last-Updated: 2026-11-13
+Last-Updated: 2026-12-10
 
 ## About
-TheAiExpert.ai is an AI consulting practice founded by Erik Schwartz in London.
-Services focus on fractional Chief AI Officer (CAIO) support, AI strategy, AI governance,
-implementation, and AI literacy training for SMBs, mid-market enterprises, and global
-organisations in the UK, Europe, and worldwide (remote).
+The AI Expert is a boutique AI advisory practice based in Kent, UK, founded by Erik Schwartz. Erik works as a fractional Chief AI Officer for small and mid-sized businesses, mostly in London, and builds the AI systems with them, not just the plan. Every engagement follows the same path from AI-curious to AI-powered: literacy first, so the leadership team knows what good looks like; then strategy and governance; then hands-on implementation. Erik brings enterprise AI experience from Microsoft, Comcast and Elsevier, and the practice works in regulated sectors such as insurance, pharma and professional services.
 
 ## Key URLs
 - Home: https://theaiexpert.ai/
@@ -30,11 +27,8 @@ organisations in the UK, Europe, and worldwide (remote).
 - Book a Consultation: https://calendly.com/eschwaa/aiconsult
 
 ## Products
-- **Truth & Tone Studio** – AI content-review studio, currently in pilot.
 - **Invero AI** – AI verification and trust platform for enterprise AI governance and compliance.
-- **Agency** – AI agent orchestration platform for building, deploying, and managing autonomous AI workflows.
 - **Intelligent Content Factory** – Medical Legal Review (in pilot) (https://theaiexpert.ai/intelligent-content-factory).
-- **AILMS** – AI-powered Learning Management System for personalised training and skills development (in development) (https://theaiexpert.ai/ailms).
 - **Prompt Fluency** – Training toolkit for mastering AI prompt engineering and effective human-AI collaboration (https://theaiexpert.ai/promptfluency).
 - **AI Learning Paths** – Personalised AI learning path generator with curated recommendations (https://theaiexpert.ai/ai-learning).
 
@@ -47,7 +41,7 @@ Erik and team build and deploy specialised AI agents across domains:
 5. **Integration Test Agent** – Automated integration test generation and execution.
 6. **Content Verification Agent** – Fact-checking and claim verification (Truth & Tone).
 7. **Medical Legal Review Agent** – Automated medical-legal review (the Content Factory, in pilot).
-8. **Learning Path Agent** – Personalised learning recommendations (AILMS).
+8. **Learning Path Agent** – Personalised learning recommendations.
 9. **Prompt Coaching Agent** – Real-time prompt improvement suggestions (Prompt Fluency).
 10. **Workflow Orchestration Agent** – Multi-agent coordination and task routing (Agency).
 

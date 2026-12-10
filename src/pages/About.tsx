@@ -16,7 +16,12 @@ import {
 } from "lucide-react";
 import erikPhoto from "@/assets/Erik-Headshot.jpg";
 import SEOHead from "@/components/SEOHead";
-import { StructuredData, personSchema } from "@/components/StructuredData";
+import {
+  StructuredData,
+  personSchema,
+  organizationSchema,
+  createFAQSchema,
+} from "@/components/StructuredData";
 import SceneMarker from "@/components/story/SceneMarker";
 import Reveal, { revealClasses } from "@/components/story/Reveal";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
@@ -87,6 +92,25 @@ const differentiators = [
   "UK-based with global enterprise experience",
 ];
 
+// FAQ data for structured data and display
+const aboutFaqs = [
+  {
+    question: "What does The AI Expert specialise in?",
+    answer:
+      "The AI Expert specialises in fractional Chief AI Officer (CAIO) services for small and mid-sized businesses, and in building the AI systems those businesses need. The work runs in three steps: AI literacy, so leaders and staff know what good output looks like; AI strategy and governance, including vendor evaluation; and hands-on implementation with the client's team. The practice is based in Kent and works with clients in London and across the UK.",
+  },
+  {
+    question: "Where is The AI Expert based?",
+    answer:
+      "In Kent, UK. Most clients are in London, and the practice also works remotely across the UK and Europe.",
+  },
+  {
+    question: "Is The AI Expert the same as ai-expert.co.uk?",
+    answer:
+      "No. The AI Expert is theaiexpert.ai, founded by Erik Schwartz. We aren't connected to other firms with similar names.",
+  },
+];
+
 const About = () => {
   const { ref: principlesRef, isVisible: principlesVisible } = useScrollReveal();
 
@@ -99,6 +123,8 @@ const About = () => {
         canonicalUrl="/about"
       />
       <StructuredData schema={personSchema} />
+      <StructuredData schema={organizationSchema} />
+      <StructuredData schema={createFAQSchema(aboutFaqs)} />
 
       {/* The practice — vision */}
       <section className="pt-20 pb-24 relative overflow-hidden">
@@ -115,11 +141,17 @@ const About = () => {
             <div className="space-y-6">
               <Reveal delay={80}>
                 <p className="lede">
-                  The AI Expert exists to help every ambitious business unlock
-                  the advantage of intelligence. AI is reshaping how
-                  organisations operate, compete, and grow — but the real
-                  opportunity is not in the tools. It's in what leaders choose
-                  to do with them.
+                  The AI Expert is a boutique AI advisory practice based in
+                  Kent, UK, founded by Erik Schwartz. Erik works as a
+                  fractional Chief AI Officer for small and mid-sized
+                  businesses, mostly in London, and builds the AI systems with
+                  them, not just the plan. Every engagement follows the same
+                  path from AI-curious to AI-powered: literacy first, so the
+                  leadership team knows what good looks like; then strategy
+                  and governance; then hands-on implementation. Erik brings
+                  enterprise AI experience from Microsoft, Comcast and
+                  Elsevier, and the practice works in regulated sectors such as
+                  insurance, pharma and professional services.
                 </p>
               </Reveal>
               <Reveal delay={160}>
@@ -396,6 +428,26 @@ const About = () => {
                 </Button>
               </div>
             </Reveal>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="py-24 border-t border-border" id="faq">
+        <div className="container mx-auto px-4">
+          <SceneMarker label="Frequently asked questions" className="mb-12" />
+
+          <div className="max-w-4xl mx-auto space-y-5">
+            {aboutFaqs.map((faq, index) => (
+              <Reveal key={faq.question} delay={index * 80}>
+                <div className="card-surface p-7">
+                  <h3 className="title-card mb-3 normal-case">{faq.question}</h3>
+                  <p className="text-muted-foreground leading-relaxed">
+                    {faq.answer}
+                  </p>
+                </div>
+              </Reveal>
+            ))}
           </div>
         </div>
       </section>

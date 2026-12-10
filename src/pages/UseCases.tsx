@@ -328,8 +328,7 @@ const UseCases = () => {
           </h1>
 
           <p className="text-xl text-muted-foreground leading-relaxed max-w-3xl mb-8">
-            AI isn't one thing - it's dozens of capabilities that can transform every function in your business.
-            The question isn't whether to use AI, but where to start and how to prioritise for maximum impact.
+            The best first AI project is usually a dull one: a task your team repeats every week, with a clear right answer and a person who checks the result. We help UK businesses find that project, prove it works on their own data, and then decide what comes next. Below are the use cases we see work most often, by department, and how to rank your own.
           </p>
 
           {/* CTAs */}

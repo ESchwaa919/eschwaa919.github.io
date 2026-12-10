@@ -28,11 +28,11 @@ import {
 const faqs = [
   {
     question: "What is a Fractional Chief AI Officer (CAIO)?",
-    answer: "A Fractional CAIO is a senior AI executive who works part-time with your organisation, providing strategic AI leadership without the cost of a full-time hire. They bring enterprise-level expertise to help you build AI capabilities, develop strategy, and oversee implementation - typically working 1-4 days per week depending on your needs."
+    answer: "A Fractional CAIO is a senior AI executive who works part-time with your organisation, providing strategic AI leadership without the cost of a full-time hire. They bring enterprise-level expertise to help you build AI capabilities, develop strategy, and oversee implementation - usually one or two days a week, more while a build runs."
   },
   {
     question: "How much does a Fractional CAIO cost compared to a full-time hire?",
-    answer: "A full-time Chief AI Officer in the UK typically commands a salary of £200,000+ plus benefits, equity, and recruitment costs. A Fractional CAIO engagement starts from around £2,000-£5,000 per month, giving you access to senior expertise at a fraction of the cost. You only pay for the time you need."
+    answer: "A full-time Chief AI Officer in the UK typically commands £200,000+ plus benefits, equity and recruitment costs. Fractional CAIO work is priced from £1,500 a day, or as a monthly retainer for one or two days a week, so you pay only for the time you need."
   },
   {
     question: "What does a Fractional CAIO actually do?",
@@ -60,6 +60,22 @@ const faqs = [
   }
 ];
 
+// The first 90 days
+const first90Days = [
+  {
+    period: "Weeks 1–3",
+    text: "find where AI would earn its keep, sitting with the people who do the work, not only the leadership team. Output: a short ranked list.",
+  },
+  {
+    period: "Weeks 4–8",
+    text: "build the first one on your own data, with a person checking every output, and measure it against how the work is done today.",
+  },
+  {
+    period: "Weeks 9–12",
+    text: "set the rules (which tools, which data, who signs off) and decide together what gets built next.",
+  },
+];
+
 // Service schema for structured data
 const fractionalCAIOService = createServiceSchema([
   {
@@ -84,7 +100,7 @@ const FractionalCAIO = () => {
     {
       icon: PoundSterling,
       title: "Cost-Effective",
-      description: "Access senior AI leadership from £2k/month instead of £200k+ for a full-time hire. Pay only for the time you need.",
+      description: "Senior AI leadership one or two days a week, without a full-time hire. Pay for the days you use.",
     },
     {
       icon: Clock,
@@ -225,7 +241,7 @@ const FractionalCAIO = () => {
     <div className="min-h-screen pt-32 pb-20">
       <SEOHead
         title="Fractional Chief AI Officer (CAIO) | Part-Time AI Leadership for SMEs"
-        description="A Fractional CAIO brings senior AI leadership to your organisation part-time. Get enterprise-level expertise from £2k/month. 20+ years experience at Microsoft, Comcast, Elsevier."
+        description="A fractional Chief AI Officer brings senior AI leadership to your business one or two days a week. From £1,500 a day. 20+ years at Microsoft, Comcast and Elsevier."
         keywords="fractional chief AI officer, fractional CAIO UK, head of AI consultant, part-time AI executive, AI leadership SME, CAIO for hire"
         canonicalUrl="/fractional-caio"
       />
@@ -259,7 +275,7 @@ const FractionalCAIO = () => {
           </h1>
 
           <p className="text-xl text-muted-foreground leading-relaxed max-w-3xl mb-4">
-            <strong className="text-foreground">A Fractional Chief AI Officer (CAIO) is a senior AI executive who works part-time with your organisation</strong> - typically 1-4 days per week. You get enterprise-level AI leadership, strategy, and implementation oversight without committing to a £200,000+ full-time hire.
+            <strong className="text-foreground">A fractional Chief AI Officer is a senior AI lead who works with your business part-time, usually one or two days a week.</strong> The AI Expert provides fractional CAIO services to small and mid-sized UK businesses, mostly in London and the South East, led by Erik Schwartz. You get one person who owns your AI strategy, your AI governance and the build, without a full-time executive hire.
           </p>
 
           <p className="text-lg text-muted-foreground leading-relaxed max-w-3xl mb-8">
@@ -296,7 +312,7 @@ const FractionalCAIO = () => {
           <div className="flex flex-wrap gap-6 pt-6 border-t border-border/50">
             <div className="flex items-center gap-2 text-sm text-muted-foreground">
               <CheckCircle2 className="w-5 h-5 text-primary" />
-              <span>From <strong className="text-foreground">£2k/month</strong></span>
+              <span><strong className="text-foreground">From £1,500 a day, or as a monthly retainer.</strong></span>
             </div>
             <div className="flex items-center gap-2 text-sm text-muted-foreground">
               <CheckCircle2 className="w-5 h-5 text-primary" />
@@ -341,9 +357,8 @@ const FractionalCAIO = () => {
                 <CardContent className="p-8">
                   <div className="grid md:grid-cols-3 gap-8 items-center">
                     <div className="text-center">
-                      <div className="text-sm text-muted-foreground uppercase tracking-wide mb-2">Full-Time CAIO</div>
-                      <div className="text-3xl font-heading text-muted-foreground line-through">£200,000+</div>
-                      <div className="text-sm text-muted-foreground mt-1">Per year + benefits</div>
+                      <div className="text-sm text-muted-foreground uppercase tracking-wide mb-2">Full-time hire</div>
+                      <div className="text-base text-muted-foreground leading-relaxed">Salary, benefits, recruitment and notice periods.</div>
                     </div>
                     <div className="text-center">
                       <div className="text-sm text-secondary uppercase tracking-wide mb-2 glow-pink">VS</div>
@@ -353,8 +368,7 @@ const FractionalCAIO = () => {
                     </div>
                     <div className="text-center">
                       <div className="text-sm text-primary uppercase tracking-wide mb-2 glow-green">Fractional CAIO</div>
-                      <div className="text-3xl font-heading text-primary glow-green">From £2,000</div>
-                      <div className="text-sm text-muted-foreground mt-1">Per month, scale as needed</div>
+                      <div className="text-base text-foreground leading-relaxed">One or two days a week, billed monthly, without a full-time hire.</div>
                     </div>
                   </div>
                 </CardContent>
@@ -586,6 +600,81 @@ const FractionalCAIO = () => {
                 <ArrowRight className="w-5 h-5 ml-2 transition-transform group-hover:translate-x-1" />
               </Link>
             </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* The first 90 days */}
+      <section className="py-20 relative" id="first-90-days">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl md:text-5xl font-heading mb-4">
+              <span className="text-foreground">THE FIRST </span>
+              <span className="text-gradient-animate glow-green">90 DAYS</span>
+            </h2>
+          </div>
+
+          <ol className="max-w-4xl mx-auto space-y-6">
+            {first90Days.map((step, index) => (
+              <li key={step.period}>
+                <Card className="card-enhanced">
+                  <CardContent className="p-6">
+                    <div className="flex items-start gap-4">
+                      <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center border border-primary/30 flex-shrink-0">
+                        <span className="text-lg font-heading text-primary">{index + 1}</span>
+                      </div>
+                      <p className="text-muted-foreground leading-relaxed">
+                        <strong className="text-foreground">{step.period}:</strong> {step.text}
+                      </p>
+                    </div>
+                  </CardContent>
+                </Card>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* When you need one, and when you don't */}
+      <section className="py-20 section-glow relative" id="when-you-need-one">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl md:text-5xl font-heading mb-4">
+              <span className="text-foreground">WHEN YOU NEED ONE, </span>
+              <span className="text-gradient-animate glow-green">AND WHEN YOU DON'T</span>
+            </h2>
+          </div>
+
+          <div className="max-w-3xl mx-auto">
+            <Card className="card-enhanced">
+              <CardContent className="p-8">
+                <p className="text-lg text-muted-foreground leading-relaxed">
+                  You need one if AI decisions keep landing on someone who already has a full-time job, if a pilot never reached production, or if staff use AI tools nobody approved. You don't if you have one well-defined project: hire a builder for that.
+                </p>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Based in Kent */}
+      <section className="py-20 relative" id="based-in-kent">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl md:text-5xl font-heading mb-4">
+              <span className="text-foreground">BASED IN KENT, </span>
+              <span className="text-gradient-animate glow-green">WORKING ACROSS LONDON AND THE SOUTH EAST</span>
+            </h2>
+          </div>
+
+          <div className="max-w-3xl mx-auto">
+            <Card className="card-enhanced">
+              <CardContent className="p-8">
+                <p className="text-lg text-muted-foreground leading-relaxed">
+                  The AI Expert is based in Kent and works with mid-sized businesses across Kent, London and the South East, in person where it helps. Look for three things in any fractional CAIO: they build as well as advise, they have done it in your sector, and they will tell you when you don't need one.
+                </p>
+              </CardContent>
+            </Card>
           </div>
         </div>
       </section>

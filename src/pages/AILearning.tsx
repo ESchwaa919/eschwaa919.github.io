@@ -337,7 +337,7 @@ const AILearning = () => {
             </h1>
 
             <p className="text-xl md:text-2xl text-muted-foreground mb-8 max-w-2xl mx-auto">
-              Get a personalized learning path from curated, free resources tailored to your goals and schedule
+              This tool builds you a free AI learning path. Tell it what you want to learn, how much time you have and how you like to learn, and it picks from free courses by Google, Microsoft, DeepLearning.AI, IBM and others, in an order that makes sense. It's the same starting point we give teams before AI literacy training.
             </p>
           </div>
         </div>

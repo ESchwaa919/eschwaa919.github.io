@@ -21,16 +21,17 @@ export const organizationSchema = {
   "name": "The AI Expert",
   "url": "https://theaiexpert.ai",
   "logo": "https://theaiexpert.ai/theaiexpert-transparent-logo.png",
-  "description": "AI consulting practice offering fractional Chief AI Officer (CAIO) services, AI strategy, and implementation for SMBs and enterprises.",
+  "description": "The AI Expert is a boutique AI advisory practice based in Kent, UK, founded by Erik Schwartz. Erik works as a fractional Chief AI Officer for small and mid-sized businesses, mostly in London, and builds the AI systems with them, not just the plan. Every engagement follows the same path from AI-curious to AI-powered: literacy first, so the leadership team knows what good looks like; then strategy and governance; then hands-on implementation. Erik brings enterprise AI experience from Microsoft, Comcast and Elsevier, and the practice works in regulated sectors such as insurance, pharma and professional services.",
   "founder": {
     "@type": "Person",
     "name": "Erik Schwartz"
   },
   "address": {
     "@type": "PostalAddress",
-    "addressLocality": "London",
-    "addressCountry": "UK"
+    "addressRegion": "Kent",
+    "addressCountry": "GB"
   },
+  "areaServed": ["London", "United Kingdom"],
   "contactPoint": {
     "@type": "ContactPoint",
     "contactType": "sales",
@@ -148,7 +149,7 @@ export function createEventSchema(event: {
       "address": {
         "@type": "PostalAddress",
         "streetAddress": event.locationAddress,
-        "addressLocality": "London",
+        "addressRegion": "Kent",
         "addressCountry": "GB"
       }
     },
@@ -196,7 +197,7 @@ export function createCourseSchema(course: {
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "Mandeville Place",
-          "addressLocality": "London",
+          "addressRegion": "Kent",
           "addressCountry": "GB"
         }
       }

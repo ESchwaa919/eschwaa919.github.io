@@ -34,7 +34,6 @@ const routes = [
   { path: '/process/sdlc',    priority: '0.7', changefreq: 'monthly' },
   { path: '/resources',       priority: '0.8', changefreq: 'weekly' },
   { path: '/contact',         priority: '0.7', changefreq: 'monthly' },
-  { path: '/courses',         priority: '0.9', changefreq: 'weekly' },
 
   // Field notes: the index plus one entry per note, only once there is a note
   ...(fieldNotes.length > 0
@@ -64,7 +63,6 @@ const routes = [
 
   // Products
   { path: '/intelligent-content-factory', priority: '0.8', changefreq: 'monthly' },
-  { path: '/ailms',           priority: '0.8', changefreq: 'monthly' },
 
   // Legal
   { path: '/privacy',         priority: '0.3', changefreq: 'yearly' },

@@ -77,7 +77,6 @@ class NavigationComponent {
                             <ul class="dropdown-menu">
                                 <li><a href="${servicePrefix}strategic-guidance.html">AI Onboarding</a></li>
                                 <li><a href="${isInSubdirectory ? '../' : ''}automlr/index.html">Compliance & Governance</a></li>
-                                <li><a href="${isInSubdirectory ? '../' : ''}ailms/index.html">E-Learning Solutions</a></li>
                                 <li><a href="${isInSubdirectory ? '../' : ''}promptfluency/index.html">AI Skills Development</a></li>
                             </ul>
                         </li>

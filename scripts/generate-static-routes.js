@@ -40,7 +40,6 @@ const routes = [
   '/ai-learning',
   '/privacy',
   '/terms',
-  '/courses',
   // Pillar pages (SEO/GEO)
   '/fractional-caio',
   '/ai-literacy',

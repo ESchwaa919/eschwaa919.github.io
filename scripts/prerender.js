@@ -30,7 +30,6 @@ const ROUTES = [
   '/services',
   '/resources',
   '/contact',
-  '/courses',
   '/fractional-caio',
   '/ai-literacy',
   '/ai-strategy',

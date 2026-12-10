@@ -106,20 +106,6 @@ const Services = () => {
       link: "/intelligent-content-factory",
       gradient: "from-emerald-600 to-teal-600",
     },
-    {
-      name: "AILMS",
-      tagline: "AI Enrichment for Learning Management Systems",
-      description:
-        "Transform static courses into dynamic, personalized learning journeys. Adaptive pathways, interactive experiences, and smart content discovery that boost engagement and retention.",
-      features: [
-        "Designed to work alongside your LMS",
-        "Personalized learning paths for each student",
-        "Interactive quizzes, simulations, and study guides",
-      ],
-      cta: "Learn More About AILMS",
-      link: "/ailms",
-      gradient: "from-green-600 to-blue-600",
-    },
   ];
 
   // Service delivery model
@@ -491,7 +477,7 @@ const Services = () => {
               <div className="mb-8 p-6 bg-primary/5 rounded-lg border border-primary/20">
                 <h3 className="text-sm font-heading text-primary uppercase tracking-wider mb-3">Domain Expertise That Matters</h3>
                 <p className="text-sm text-muted-foreground leading-relaxed">
-                  Our Intelligent Content Factory platform automates pharmaceutical medical-legal review with multi-agent AI. Our AILMS enriches learning management systems with adaptive AI pathways. Each solution is built with deep domain knowledge and regulatory awareness.
+                  Our Intelligent Content Factory platform automates pharmaceutical medical-legal review with multi-agent AI. Each solution is built with deep domain knowledge and regulatory awareness.
                 </p>
                 <div className="flex flex-wrap gap-4 mt-4">
                   <Link to="/ai-governance" className="text-sm text-primary hover:text-primary/80 flex items-center gap-1">
@@ -550,7 +536,12 @@ const Services = () => {
             </p>
           </div>
 
-          <div className="grid lg:grid-cols-2 gap-10 max-w-7xl mx-auto">
+          {/* One product renders as a single centred card; two or more go back to a two-column grid */}
+          <div
+            className={`grid gap-10 mx-auto ${
+              products.length > 1 ? "lg:grid-cols-2 max-w-7xl" : "max-w-3xl"
+            }`}
+          >
             {products.map((product, index) => (
               <Card
                 key={index}

@@ -362,10 +362,7 @@ const AiExpertSDLC = () => {
             </span>
           </h1>
           <p className="text-xl text-muted-foreground leading-relaxed max-w-3xl mx-auto">
-            From planning to full CI/CD, run by an orchestrated AI team under
-            human direction. A repeatable lifecycle where every change begins as
-            a written specification and ends as verified behaviour in the real
-            environment.
+            The AI Expert SDLC is how we ship software with AI doing most of the typing. Every change starts as a written spec, is built by AI agents under a human lead, is checked by a second AI and a person before it merges, and is tested again in the live system after it ships. It's the method we use on our own products and on client builds.
           </p>
 
           <div className="flex flex-wrap gap-3 justify-center pt-2">

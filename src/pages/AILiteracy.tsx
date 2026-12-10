@@ -717,7 +717,7 @@ const AILiteracy = () => {
                         className="border-secondary/50 text-secondary hover:bg-secondary/10"
                         asChild
                       >
-                        <a href="/roi-calculator.html">
+                        <a href="/roi-calculator">
                           <TrendingUp className="w-5 h-5 mr-2" />
                           Calculate AI ROI
                         </a>

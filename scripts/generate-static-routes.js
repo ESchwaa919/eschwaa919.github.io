@@ -40,7 +40,6 @@ const routes = [
   '/ai-learning',
   '/privacy',
   '/terms',
-  '/courses',
   // Pillar pages (SEO/GEO)
   '/fractional-caio',
   '/ai-literacy',
@@ -57,6 +56,8 @@ const routes = [
 // for direct loads, which GitHub Pages answers from dist/ before React runs.
 const REDIRECTS = {
   '/automlr': '/intelligent-content-factory',
+  // The 14 Aug workshop is over; old /courses links land on Contact
+  '/courses': '/contact',
 };
 
 const BASE_URL = 'https://theaiexpert.ai';

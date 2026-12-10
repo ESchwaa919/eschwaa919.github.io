@@ -8,7 +8,6 @@ import Footer from "@/components/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
 import AmbientBackground from "@/components/AmbientBackground";
 import Index from "./pages/Index";
-import Courses from "./pages/Courses";
 import About from "./pages/About";
 import Process from "./pages/Process";
 import AiExpertSDLC from "./pages/AiExpertSDLC";
@@ -72,7 +71,8 @@ const App = () => (
           {/* Product renamed (14 Nov 2026): old links land on the new path */}
           <Route path="/automlr" element={<Navigate to="/intelligent-content-factory" replace />} />
           <Route path="/ailms" element={<AILMS />} />
-          <Route path="/courses" element={<Courses />} />
+          {/* The 14 Aug workshop is over — old links land on Contact */}
+          <Route path="/courses" element={<Navigate to="/contact" replace />} />
 
           {/* Pillar pages for SEO/GEO */}
           <Route path="/fractional-caio" element={<FractionalCAIO />} />

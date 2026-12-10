@@ -55,7 +55,7 @@ const Footer = () => {
     },
     {
       icon: MapPin,
-      text: "Kent, UK",
+      text: "London & South East England",
       href: null,
     },
   ];

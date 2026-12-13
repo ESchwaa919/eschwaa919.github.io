@@ -1,7 +1,11 @@
 import { createRoot, hydrateRoot } from "react-dom/client";
 import { HelmetProvider } from "react-helmet-async";
 import App from "./App.tsx";
+import { purgeExpiredStoredDetails } from "@/hooks/useLeadCapture";
 import "./index.css";
+
+// Once per page load, on every route: delete remembered download details that have expired.
+purgeExpiredStoredDetails();
 
 const rootElement = document.getElementById("root")!;
 const app = (

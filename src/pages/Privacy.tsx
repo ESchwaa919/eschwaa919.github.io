@@ -42,7 +42,7 @@ const Privacy = () => {
               <section>
                 <h2 className="text-2xl font-heading text-primary mb-4">What we collect, and why</h2>
                 <p className="text-muted-foreground leading-relaxed">
-                  Only what you choose to send us: your name, email and message when you use the contact form; your name and email when you request a download; your details and your assessment scores when you ask for your assessment results; and whatever you write in an email or a booking. We use it to reply, to send what you asked for, and to arrange and deliver work you've requested. That is our legal basis: our legitimate interest in answering you, or taking steps toward a contract you've asked about.
+                  Only what you choose to send us: your name, email and message when you use the contact form; your name and email (and company, for the ROI calculator) when you request a download; your details and your assessment scores when you ask for your assessment results; and whatever you write in an email or a booking. We use it to reply, to send what you asked for, and to arrange and deliver work you've requested. That is our legal basis: our legitimate interest in answering you, or taking steps toward a contract you've asked about.
                 </p>
               </section>
 
@@ -56,7 +56,7 @@ const Privacy = () => {
               <section>
                 <h2 className="text-2xl font-heading text-primary mb-4">In your browser</h2>
                 <p className="text-muted-foreground leading-relaxed">
-                  After you request a download, your name and email are kept in your browser for up to 48 hours so you don't have to type them again. If you download something else in that time, they're sent to us with that request. You can clear them by clearing your site data. The assessment keeps your answers in your browser until you ask for your results; your scores are then sent to us with your details.
+                  After you request a download, your name and email are kept in your browser for up to 48 hours so you don't have to type them again. If you download something else in that time, they're sent to us with that request. After 48 hours they're no longer used, and the site deletes them the next time you visit; you can also clear them yourself by clearing your site data. The assessment keeps your answers in your browser until you ask for your results; your scores are then sent to us with your details.
                 </p>
               </section>
 

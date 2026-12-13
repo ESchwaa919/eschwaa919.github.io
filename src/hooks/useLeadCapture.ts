@@ -3,7 +3,11 @@ import emailjs from "@emailjs/browser"
 import { toast } from "sonner"
 
 const LEAD_STORAGE_KEY = "theaiexpert_lead"
-const LEAD_EXPIRY_HOURS = 24
+const LEAD_EXPIRY_HOURS = 48
+
+// Written by public/download-component.js on the static microsite pages. It keeps its
+// own expiry (an `expiryTime` timestamp, also 48 hours) inside the stored value.
+const DOWNLOAD_COMPONENT_STORAGE_KEY = "aiexpert_user_data"
 
 interface LeadData {
   name: string
@@ -54,6 +58,56 @@ function getStoredLead(): LeadData | null {
     return data
   } catch {
     return null
+  }
+}
+
+/**
+ * Deletes remembered download details once they have expired, so the Privacy page's
+ * 48 hour promise holds on any page, not just the ones that read the details.
+ *
+ * Two stores are checked:
+ *  - theaiexpert_lead: JSON with a `timestamp`; expires LEAD_EXPIRY_HOURS after it.
+ *  - aiexpert_user_data: JSON with an `expiryTime` (ms since epoch); expires at that moment.
+ *
+ * A value that doesn't parse, or has no usable timestamp, can't be shown to be in date,
+ * so it is removed too. Details that haven't expired are left exactly as they are.
+ * Every storage call is wrapped, so blocked or unavailable storage never breaks a page.
+ */
+export function purgeExpiredStoredDetails(): void {
+  const stores: Array<{ key: string; expiresAt: (value: unknown) => unknown }> = [
+    {
+      key: LEAD_STORAGE_KEY,
+      expiresAt: (value) => {
+        const timestamp = (value as { timestamp?: unknown } | null)?.timestamp
+        return typeof timestamp === "number"
+          ? timestamp + LEAD_EXPIRY_HOURS * 60 * 60 * 1000
+          : undefined
+      },
+    },
+    {
+      key: DOWNLOAD_COMPONENT_STORAGE_KEY,
+      expiresAt: (value) => (value as { expiryTime?: unknown } | null)?.expiryTime,
+    },
+  ]
+
+  for (const { key, expiresAt } of stores) {
+    try {
+      const stored = localStorage.getItem(key)
+      if (stored === null) continue
+
+      let expiry: unknown
+      try {
+        expiry = expiresAt(JSON.parse(stored))
+      } catch {
+        expiry = undefined // doesn't parse
+      }
+
+      if (typeof expiry !== "number" || !Number.isFinite(expiry) || Date.now() > expiry) {
+        localStorage.removeItem(key)
+      }
+    } catch {
+      // Storage is blocked or unavailable: nothing to purge, and nothing to break.
+    }
   }
 }
 
@@ -153,7 +207,7 @@ export function useLeadCapture(options: UseLeadCaptureOptions = {}): LeadCapture
       // Send lead notification
       await sendLeadNotification(name, email, resourceName, leadSource, false)
 
-      // Store lead data for 24 hours
+      // Store lead data for 48 hours (LEAD_EXPIRY_HOURS)
       storeLead(name, email)
       setLeadData({ name, email, timestamp: Date.now() })
 

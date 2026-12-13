@@ -6,7 +6,7 @@ const Privacy = () => {
     <div className="min-h-screen pt-32 pb-20">
       <SEOHead
         title="Privacy Policy"
-        description="Privacy policy for theaiexpert.ai. We take your privacy seriously - no tracking, no data selling, no invasive analytics."
+        description="Privacy policy for theaiexpert.ai: no tracking, no data selling, and exactly which services handle the information you send us."
         canonicalUrl="/privacy"
       />
       <div className="container mx-auto px-4">
@@ -16,77 +16,65 @@ const Privacy = () => {
           </h1>
 
           <p className="text-muted-foreground mb-8">
-            Last updated: November 24, 2025
+            Last updated: December 13, 2026
           </p>
 
           <Card className="bg-card border-2 border-border shadow-cyber mb-8">
             <CardContent className="p-8 space-y-6">
               <section>
-                <h2 className="text-2xl font-heading text-primary mb-4">Our Commitment</h2>
+                <h2 className="text-2xl font-heading text-primary mb-4">Who we are</h2>
                 <p className="text-muted-foreground leading-relaxed">
-                  At aiexpert.ai, we take your privacy seriously. We don't track, we don't sell data, and we don't use invasive analytics. This page explains how we handle any information you choose to share with us.
-                </p>
-              </section>
-
-              <section>
-                <h2 className="text-2xl font-heading text-primary mb-4">Information We Collect</h2>
-                <p className="text-muted-foreground leading-relaxed mb-4">
-                  We only collect information you explicitly provide to us through:
-                </p>
-                <ul className="list-disc list-inside text-muted-foreground space-y-2 ml-4">
-                  <li>Contact forms</li>
-                  <li>Email communications</li>
-                  <li>Calendly booking integrations</li>
-                  <li>Assessment tools (stored locally in your browser)</li>
-                </ul>
-              </section>
-
-              <section>
-                <h2 className="text-2xl font-heading text-primary mb-4">How We Use Your Information</h2>
-                <p className="text-muted-foreground leading-relaxed mb-4">
-                  Information you provide is used solely to:
-                </p>
-                <ul className="list-disc list-inside text-muted-foreground space-y-2 ml-4">
-                  <li>Respond to your inquiries</li>
-                  <li>Schedule consultations</li>
-                  <li>Provide the services you've requested</li>
-                  <li>Send relevant AI insights (only if you've opted in)</li>
-                </ul>
-              </section>
-
-              <section>
-                <h2 className="text-2xl font-heading text-primary mb-4">Cookies</h2>
-                <p className="text-muted-foreground leading-relaxed">
-                  We use minimal, essential cookies only for site functionality. No tracking cookies, no third-party analytics, no advertising cookies.
-                </p>
-              </section>
-
-              <section>
-                <h2 className="text-2xl font-heading text-primary mb-4">Data Security</h2>
-                <p className="text-muted-foreground leading-relaxed">
-                  Your data is stored securely and is never sold, rented, or shared with third parties for marketing purposes.
-                </p>
-              </section>
-
-              <section>
-                <h2 className="text-2xl font-heading text-primary mb-4">Your Rights</h2>
-                <p className="text-muted-foreground leading-relaxed mb-4">
-                  You have the right to:
-                </p>
-                <ul className="list-disc list-inside text-muted-foreground space-y-2 ml-4">
-                  <li>Request access to your personal data</li>
-                  <li>Request correction or deletion of your data</li>
-                  <li>Opt out of communications at any time</li>
-                </ul>
-              </section>
-
-              <section>
-                <h2 className="text-2xl font-heading text-primary mb-4">Contact</h2>
-                <p className="text-muted-foreground leading-relaxed">
-                  For privacy-related questions or requests, contact us at:{" "}
+                  This site is run by The AI Expert (theaiexpert.ai), which decides how your information is used. Questions or requests:{" "}
                   <a href="mailto:erik@theaiexpert.ai" className="text-primary hover:underline">
                     erik@theaiexpert.ai
                   </a>
+                  .
+                </p>
+              </section>
+
+              <section>
+                <h2 className="text-2xl font-heading text-primary mb-4">No tracking</h2>
+                <p className="text-muted-foreground leading-relaxed">
+                  We don't use analytics, advertising or tracking cookies, and we never sell or rent your information.
+                </p>
+              </section>
+
+              <section>
+                <h2 className="text-2xl font-heading text-primary mb-4">What we collect, and why</h2>
+                <p className="text-muted-foreground leading-relaxed">
+                  Only what you choose to send us: your name, email and message when you use the contact form; your name and email when you request a download; and whatever you write in an email or a booking. We use it to reply, to send what you asked for, and to arrange and deliver work you've requested. That is our legal basis: our legitimate interest in answering you, or taking steps toward a contract you've asked about.
+                </p>
+              </section>
+
+              <section>
+                <h2 className="text-2xl font-heading text-primary mb-4">Who else handles it</h2>
+                <p className="text-muted-foreground leading-relaxed">
+                  Four services help run the site. EmailJS delivers form messages to our inbox. Calendly handles bookings under its own privacy policy. Google Fonts serves the site's typefaces and sees your IP address. GitHub Pages hosts the site and keeps standard server logs. Nobody else receives your information.
+                </p>
+              </section>
+
+              <section>
+                <h2 className="text-2xl font-heading text-primary mb-4">In your browser</h2>
+                <p className="text-muted-foreground leading-relaxed">
+                  After you request a download, your name and email are kept in your browser for up to 48 hours so you don't have to type them again. Nothing is sent to us from there; you can clear it by clearing your site data. The assessment tool keeps its answers in your browser only.
+                </p>
+              </section>
+
+              <section>
+                <h2 className="text-2xl font-heading text-primary mb-4">How long we keep it</h2>
+                <p className="text-muted-foreground leading-relaxed">
+                  We keep enquiries and correspondence while we're in touch and for up to two years after, unless you ask us to delete them sooner or we have to keep records for longer by law.
+                </p>
+              </section>
+
+              <section>
+                <h2 className="text-2xl font-heading text-primary mb-4">Your rights</h2>
+                <p className="text-muted-foreground leading-relaxed">
+                  You can ask to see, correct or delete your information, or object to how we use it, by emailing{" "}
+                  <a href="mailto:erik@theaiexpert.ai" className="text-primary hover:underline">
+                    erik@theaiexpert.ai
+                  </a>
+                  . If you're unhappy with our answer, you can complain to the Information Commissioner's Office (ico.org.uk).
                 </p>
               </section>
             </CardContent>

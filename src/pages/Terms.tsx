@@ -6,7 +6,7 @@ const Terms = () => {
     <div className="min-h-screen pt-32 pb-20">
       <SEOHead
         title="Terms of Service"
-        description="Terms of service for theaiexpert.ai. By accessing or using our site, you agree to be bound by these terms."
+        description="Terms of service for The AI Expert (theaiexpert.ai). By accessing or using our site, you agree to be bound by these terms."
         canonicalUrl="/terms"
       />
       <div className="container mx-auto px-4">
@@ -16,7 +16,7 @@ const Terms = () => {
           </h1>
 
           <p className="text-muted-foreground mb-8">
-            Last updated: November 24, 2025
+            Last updated: December 13, 2026
           </p>
 
           <Card className="bg-card border-2 border-border shadow-cyber mb-8">
@@ -24,24 +24,27 @@ const Terms = () => {
               <section>
                 <h2 className="text-2xl font-heading text-primary mb-4">Agreement to Terms</h2>
                 <p className="text-muted-foreground leading-relaxed">
-                  By accessing or using aiexpert.ai, you agree to be bound by these Terms of Service and all applicable laws and regulations. If you do not agree with any of these terms, you are prohibited from using this site.
+                  By accessing or using The AI Expert (theaiexpert.ai), you agree to be bound by these Terms of Service and all applicable laws and regulations. If you do not agree with any of these terms, you are prohibited from using this site.
                 </p>
               </section>
 
               <section>
                 <h2 className="text-2xl font-heading text-primary mb-4">Services</h2>
                 <p className="text-muted-foreground leading-relaxed">
-                  aiexpert.ai provides AI consulting services, including strategy development, implementation support, and fractional CAIO services. Specific terms for professional engagements are outlined in separate service agreements.
+                  The AI Expert provides AI consulting services, including strategy development, implementation support, and fractional CAIO services. Specific terms for professional engagements are outlined in separate service agreements.
                 </p>
               </section>
 
               <section>
                 <h2 className="text-2xl font-heading text-primary mb-4">Intellectual Property</h2>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  The content on this website, including but not limited to text, graphics, logos, and tools, is the property of aiexpert.ai and is protected by intellectual property laws.
+                  The content on this website, including but not limited to text, graphics, logos, and tools, is the property of The AI Expert and is protected by intellectual property laws.
+                </p>
+                <p className="text-muted-foreground leading-relaxed mb-4">
+                  You may not reproduce, distribute, or create derivative works without explicit written permission.
                 </p>
                 <p className="text-muted-foreground leading-relaxed">
-                  You may not reproduce, distribute, or create derivative works without explicit written permission.
+                  You're welcome to share our field-note cards unaltered, with credit to The AI Expert and a link to theaiexpert.ai.
                 </p>
               </section>
 
@@ -62,7 +65,7 @@ const Terms = () => {
               <section>
                 <h2 className="text-2xl font-heading text-primary mb-4">Limitation of Liability</h2>
                 <p className="text-muted-foreground leading-relaxed">
-                  In no event shall aiexpert.ai or its owner be liable for any damages arising from the use or inability to use this website or its services.
+                  In no event shall The AI Expert or its owner be liable for any damages arising from the use or inability to use this website or its services. Nothing in these terms limits liability that cannot be limited by law, including for death or personal injury caused by negligence, or for fraud.
                 </p>
               </section>
 

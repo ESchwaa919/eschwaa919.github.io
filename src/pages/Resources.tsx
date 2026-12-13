@@ -405,7 +405,7 @@ const Resources = () => {
           </p>
           {isLeadCaptured && (
             <p className="text-sm text-primary glow-green">
-              Welcome back! Downloads are instant for the next 24 hours.
+              Welcome back! Downloads are instant for the next 48 hours.
             </p>
           )}
         </div>

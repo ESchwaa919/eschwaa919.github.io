@@ -3,7 +3,51 @@
 class DownloadComponent {
     constructor() {
         this.currentDownload = null;
+        this.purgeExpiredUserData();
         this.init();
+    }
+
+    // Deletes remembered download details once they have expired, so the Privacy page's
+    // 48 hour promise holds on these static pages, which never load the React app.
+    // Mirrors purgeExpiredStoredDetails() in src/hooks/useLeadCapture.ts: keep the two in step.
+    //  - aiexpert_user_data (this component): { ..., expiryTime }, expires at expiryTime.
+    //  - theaiexpert_lead (React app): { name, email, timestamp }, expires 48 hours after timestamp.
+    // A value that doesn't parse, or has no usable timestamp, is removed too. Details that
+    // haven't expired are left untouched. Blocked storage is ignored, so a page never breaks.
+    purgeExpiredUserData() {
+        const leadExpiryMs = 48 * 60 * 60 * 1000;
+        const stores = [
+            {
+                key: 'aiexpert_user_data',
+                expiresAt: (value) => (value ? value.expiryTime : undefined)
+            },
+            {
+                key: 'theaiexpert_lead',
+                expiresAt: (value) => (value && typeof value.timestamp === 'number'
+                    ? value.timestamp + leadExpiryMs
+                    : undefined)
+            }
+        ];
+
+        for (const store of stores) {
+            try {
+                const stored = localStorage.getItem(store.key);
+                if (stored === null) continue;
+
+                let expiry;
+                try {
+                    expiry = store.expiresAt(JSON.parse(stored));
+                } catch (parseError) {
+                    expiry = undefined; // doesn't parse
+                }
+
+                if (typeof expiry !== 'number' || !isFinite(expiry) || Date.now() > expiry) {
+                    localStorage.removeItem(store.key);
+                }
+            } catch (storageError) {
+                // Storage is blocked or unavailable: nothing to purge, and nothing to break.
+            }
+        }
     }
 
     // User data management with localStorage

@@ -259,7 +259,7 @@ const AILearning = () => {
         }
       )
 
-      // Store lead in localStorage for 24 hours
+      // Store lead in localStorage for 48 hours (LEAD_EXPIRY_HOURS in useLeadCapture)
       const leadStorage = {
         name,
         email,

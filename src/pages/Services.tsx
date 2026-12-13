@@ -470,7 +470,7 @@ const Services = () => {
                 </h2>
               </div>
               <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
-                Industry-specific AI solutions and niche expertise for unique challenges. From pharmaceutical compliance to education technology, we bring deep domain knowledge.
+                Industry-specific AI solutions and niche expertise for unique challenges, with deep domain knowledge in regulated sectors like pharma.
               </p>
 
               {/* In Practice */}
@@ -531,8 +531,7 @@ const Services = () => {
               </span>
             </h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              Purpose-built AI solutions for pharmaceutical compliance and
-              education technology
+              Purpose-built AI for pharmaceutical content compliance
             </p>
           </div>
 
